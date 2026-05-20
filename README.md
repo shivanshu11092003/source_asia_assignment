@@ -1,8 +1,8 @@
-# Source Asia Backend Assignment (Bun + File-Based Routing)
+# Source Asia Backend Assignment 
 
 This repository contains the backend assignment implementing a Rate-Limited API and a Product Catalog API. It has been highly optimized using **Bun**, leveraging its blazing-fast HTTP server and native **File-Based Routing** architecture.
 
-## Technical Stack & SDE-3 Optimizations
+## Technical Stack
 - **Bun**: Replaces Node.js for significantly faster startup times, execution, and native TypeScript support without `ts-node`.
 - **File-Based Routing**: Utilizes `Bun.FileSystemRouter` to map the `src/api` directory structure directly to HTTP endpoints, keeping routes clean and predictable (similar to Next.js API routes).
 - **Decoupled Architecture**: Standard Web APIs (`Request`, `Response`) are used in the routing layer, while business logic resides cleanly in isolated `services`.
